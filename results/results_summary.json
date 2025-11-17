@@ -1,0 +1,370 @@
+{
+  "best_model": "xgboost",
+  "test_results": {
+    "xgboost": {
+      "accuracy": 0.6084788029925187,
+      "precision": 0.6312056737588653,
+      "recall": 0.7705627705627706,
+      "f1": 0.6939571150097466,
+      "roc_auc": 0.6256684491978609,
+      "log_loss": 0.7363358932218608
+    },
+    "lightgbm": {
+      "accuracy": 0.600997506234414,
+      "precision": 0.628158844765343,
+      "recall": 0.7532467532467533,
+      "f1": 0.6850393700787402,
+      "roc_auc": 0.6153043035395976,
+      "log_loss": 0.7538206228838904
+    },
+    "catboost": {
+      "accuracy": 0.6034912718204489,
+      "precision": 0.625,
+      "recall": 0.7792207792207793,
+      "f1": 0.6936416184971098,
+      "roc_auc": 0.6200916730328495,
+      "log_loss": 0.731467342613253
+    },
+    "random_forest": {
+      "accuracy": 0.5935162094763092,
+      "precision": 0.6223021582733813,
+      "recall": 0.7489177489177489,
+      "f1": 0.6797642436149313,
+      "roc_auc": 0.6345047109752993,
+      "log_loss": 0.6620384007865167
+    }
+  },
+  "val_results": {
+    "xgboost": {
+      "accuracy": 0.7343550446998723,
+      "precision": 0.736318407960199,
+      "recall": 0.8305274971941639,
+      "f1": 0.7805907172995781,
+      "roc_auc": 0.8133216943093486,
+      "log_loss": 0.5237603217180472
+    },
+    "lightgbm": {
+      "accuracy": 0.7298850574712644,
+      "precision": 0.734,
+      "recall": 0.8237934904601572,
+      "f1": 0.7763088313061872,
+      "roc_auc": 0.8102074240345845,
+      "log_loss": 0.5267642299673819
+    },
+    "catboost": {
+      "accuracy": 0.7279693486590039,
+      "precision": 0.7299703264094956,
+      "recall": 0.8282828282828283,
+      "f1": 0.7760252365930599,
+      "roc_auc": 0.803130897451885,
+      "log_loss": 0.5335304907620718
+    },
+    "random_forest": {
+      "accuracy": 0.723499361430396,
+      "precision": 0.721042471042471,
+      "recall": 0.8383838383838383,
+      "f1": 0.7752983912817851,
+      "roc_auc": 0.8036945587562871,
+      "log_loss": 0.5451218242699153
+    }
+  },
+  "best_params": {
+    "subsample": 0.9,
+    "reg_lambda": 1.5,
+    "reg_alpha": 0,
+    "n_estimators": 200,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "gamma": 0.2,
+    "colsample_bytree": 1.0
+  },
+  "feature_importance": [
+    {
+      "feature": "f_1_odds",
+      "importance": 0.15049037337303162
+    },
+    {
+      "feature": "odds_diff",
+      "importance": 0.05935027077794075
+    },
+    {
+      "feature": "f_1_favorite",
+      "importance": 0.056813471019268036
+    },
+    {
+      "feature": "f_2_fighter_SlpM",
+      "importance": 0.0447043851017952
+    },
+    {
+      "feature": "win_pct_diff",
+      "importance": 0.04228055104613304
+    },
+    {
+      "feature": "f_2_odds",
+      "importance": 0.029905768111348152
+    },
+    {
+      "feature": "f_2_fighter_weight_lbs",
+      "importance": 0.026140742003917694
+    },
+    {
+      "feature": "f_2_fighter_w",
+      "importance": 0.02355533465743065
+    },
+    {
+      "feature": "f_1_fighter_w",
+      "importance": 0.0219197366386652
+    },
+    {
+      "feature": "f_2_fighter_TD_Def",
+      "importance": 0.021728452295064926
+    },
+    {
+      "feature": "slpm_diff",
+      "importance": 0.02164231240749359
+    },
+    {
+      "feature": "f_1_total_fights",
+      "importance": 0.021006260067224503
+    },
+    {
+      "feature": "f_2_fighter_TD_Acc",
+      "importance": 0.01788630150258541
+    },
+    {
+      "feature": "str_acc_diff",
+      "importance": 0.017004191875457764
+    },
+    {
+      "feature": "str_def_diff",
+      "importance": 0.016681497916579247
+    },
+    {
+      "feature": "f_2_fighter_Str_Acc",
+      "importance": 0.016378164291381836
+    },
+    {
+      "feature": "f_2_fighter_Sub_Avg",
+      "importance": 0.015125344507396221
+    },
+    {
+      "feature": "f_2_total_fights",
+      "importance": 0.014359422959387302
+    },
+    {
+      "feature": "f_1_age",
+      "importance": 0.014124206267297268
+    },
+    {
+      "feature": "f_2_fighter_Str_Def",
+      "importance": 0.013775990344583988
+    },
+    {
+      "feature": "f_1_fighter_l",
+      "importance": 0.013688095845282078
+    },
+    {
+      "feature": "f_1_fighter_Sub_Avg",
+      "importance": 0.013146784156560898
+    },
+    {
+      "feature": "td_def_diff",
+      "importance": 0.013055811636149883
+    },
+    {
+      "feature": "f_1_fighter_Str_Acc",
+      "importance": 0.012500855140388012
+    },
+    {
+      "feature": "f_1_fighter_SApM",
+      "importance": 0.01244361326098442
+    },
+    {
+      "feature": "age_diff",
+      "importance": 0.012434620410203934
+    },
+    {
+      "feature": "f_1_fighter_TD_Acc",
+      "importance": 0.012367849238216877
+    },
+    {
+      "feature": "f_2_win_pct",
+      "importance": 0.011734608560800552
+    },
+    {
+      "feature": "f_1_fighter_SlpM",
+      "importance": 0.01155638974159956
+    },
+    {
+      "feature": "f_2_fighter_l",
+      "importance": 0.011404997669160366
+    },
+    {
+      "feature": "f_1_fighter_TD_Def",
+      "importance": 0.011386340484023094
+    },
+    {
+      "feature": "td_avg_diff",
+      "importance": 0.010904550552368164
+    },
+    {
+      "feature": "sapm_diff",
+      "importance": 0.01079810131341219
+    },
+    {
+      "feature": "f_2_sub_odds",
+      "importance": 0.010668045841157436
+    },
+    {
+      "feature": "f_1_ranking",
+      "importance": 0.010362445376813412
+    },
+    {
+      "feature": "title_fight",
+      "importance": 0.009925005957484245
+    },
+    {
+      "feature": "f_2_ko_odds",
+      "importance": 0.00961980503052473
+    },
+    {
+      "feature": "f_2_ranked",
+      "importance": 0.009532787837088108
+    },
+    {
+      "feature": "weight_diff",
+      "importance": 0.009424766525626183
+    },
+    {
+      "feature": "f_2_age",
+      "importance": 0.009375201538205147
+    },
+    {
+      "feature": "reach_diff",
+      "importance": 0.009204793721437454
+    },
+    {
+      "feature": "f_1_sub_odds",
+      "importance": 0.009097205474972725
+    },
+    {
+      "feature": "f_1_fighter_TD_Avg",
+      "importance": 0.00906623899936676
+    },
+    {
+      "feature": "f_2_fighter_SApM",
+      "importance": 0.00897312257438898
+    },
+    {
+      "feature": "ranking_diff",
+      "importance": 0.008879662491381168
+    },
+    {
+      "feature": "f_1_win_pct",
+      "importance": 0.00877785962074995
+    },
+    {
+      "feature": "f_2_fighter_TD_Avg",
+      "importance": 0.008392629213631153
+    },
+    {
+      "feature": "height_diff",
+      "importance": 0.008339837193489075
+    },
+    {
+      "feature": "f_1_fighter_weight_lbs",
+      "importance": 0.00813010148704052
+    },
+    {
+      "feature": "f_2_fighter_reach_cm",
+      "importance": 0.00791180320084095
+    },
+    {
+      "feature": "sub_avg_diff",
+      "importance": 0.007024691440165043
+    },
+    {
+      "feature": "f_1_fighter_Str_Def",
+      "importance": 0.006832287181168795
+    },
+    {
+      "feature": "td_acc_diff",
+      "importance": 0.006385470274835825
+    },
+    {
+      "feature": "f_1_fighter_reach_cm",
+      "importance": 0.006161528639495373
+    },
+    {
+      "feature": "f_1_ko_odds",
+      "importance": 0.005450343247503042
+    },
+    {
+      "feature": "f_1_ranked",
+      "importance": 0.0050921253859996796
+    },
+    {
+      "feature": "stance_match",
+      "importance": 0.004117184784263372
+    },
+    {
+      "feature": "f_1_fighter_height_cm",
+      "importance": 0.0009596277377568185
+    },
+    {
+      "feature": "f_2_ranking",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_2_fighter_nc_dq",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_2_fighter_d",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_2_fighter_height_cm",
+      "importance": 0.0
+    },
+    {
+      "feature": "ranked_diff",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_1_fighter_nc_dq",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_1_fighter_d",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_1_stance_orthodox",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_1_stance_southpaw",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_2_stance_orthodox",
+      "importance": 0.0
+    },
+    {
+      "feature": "f_2_stance_southpaw",
+      "importance": 0.0
+    },
+    {
+      "feature": "num_rounds",
+      "importance": 0.0
+    }
+  ],
+  "data_info": {
+    "train_size": 6264,
+    "val_size": 1566,
+    "test_size": 401,
+    "n_features": 70
+  }
+}

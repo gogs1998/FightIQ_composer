@@ -1,0 +1,38 @@
+{
+  "fights": [
+    {
+      "date": "2023-11-11",
+      "event": "UFC 295",
+      "f_1": "Jon Jones",
+      "f_2": "Ciryl Gane",
+      "winner": "Jon Jones",
+      "method": "Submission",
+      "round": 1,
+      "weight_class": "Heavyweight",
+      "title_fight": true
+    },
+    {
+      "date": "2023-07-29",
+      "event": "UFC 291",
+      "f_1": "Alexander Volkanovski",
+      "f_2": "Yair Rodriguez",
+      "winner": "Alexander Volkanovski",
+      "method": "KO/TKO",
+      "round": 3,
+      "weight_class": "Featherweight",
+      "title_fight": true
+    },
+    {
+      "date": "2023-03-04",
+      "event": "UFC 285",
+      "f_1": "Jon Jones",
+      "f_2": "Ciryl Gane",
+      "winner": "Jon Jones",
+      "method": "Submission",
+      "round": 1,
+      "weight_class": "Heavyweight",
+      "title_fight": true
+    }
+  ]
+}
+

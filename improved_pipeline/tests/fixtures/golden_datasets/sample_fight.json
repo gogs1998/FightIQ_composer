@@ -1,0 +1,31 @@
+{
+  "event_date": "2024-01-15",
+  "f_1_name": "Test Fighter A",
+  "f_2_name": "Test Fighter B",
+  "winner": "Test Fighter A",
+  "result": "KO/TKO",
+  "f_1_fighter_w": 10,
+  "f_1_fighter_l": 2,
+  "f_1_fighter_d": 0,
+  "f_2_fighter_w": 8,
+  "f_2_fighter_l": 3,
+  "f_2_fighter_d": 0,
+  "f_1_fighter_SlpM": 4.5,
+  "f_2_fighter_SlpM": 3.8,
+  "f_1_fighter_Str_Acc": 0.55,
+  "f_2_fighter_Str_Acc": 0.52,
+  "f_1_fighter_TD_Avg": 2.1,
+  "f_2_fighter_TD_Avg": 1.8,
+  "f_1_fighter_reach_cm": 180.0,
+  "f_2_fighter_reach_cm": 175.0,
+  "weight_class": "Lightweight",
+  "title_fight": false,
+  "num_rounds": 3,
+  "expected_features": {
+    "win_pct_diff": 0.106,
+    "slpm_diff": 0.7,
+    "reach_diff": 5.0,
+    "td_diff": 0.3
+  }
+}
+
